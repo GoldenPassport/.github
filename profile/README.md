@@ -17,3 +17,23 @@ over the API, or from your own agent over MCP.
 | **gpai‑process‑motion‑planner‑kit** | **The kit.** The theme, components, layouts and server-side helpers every Golden Passport AI app shares. |
 
 Opening soon as open source, under the Apache 2.0 licence.
+
+### Quickstart
+
+Once the repositories are open, run Golden Passport AI on your own computer. You need Python 3.12+ with
+[uv](https://docs.astral.sh/uv/), Node with [pnpm](https://pnpm.io) and [Mailpit](https://mailpit.axllent.org)
+(`brew install mailpit`), which catches the sign-in emails locally.
+
+```bash
+git clone https://github.com/GoldenPassport/gpai-process-motion-planner.git
+git clone https://github.com/GoldenPassport/gpai-process-motion-planner-kit.git
+git clone https://github.com/GoldenPassport/gpai-process-motion-planner-app.git
+cd gpai-process-motion-planner-app
+(cd web && pnpm install)
+scripts/dev.sh
+```
+
+Open http://localhost:3200, sign in with any email, and open the link that arrives in Mailpit at
+http://localhost:8025. The decision model, [Kev](https://github.com/jaredpalmer/kev), is optional: clone it next to the
+others as `kev` and `scripts/dev.sh` starts it too. Without it the tools still answer, but they say they have not read
+the texts.
