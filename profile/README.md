@@ -10,6 +10,12 @@ The thinking behind them: [goldenpassport.blog](https://goldenpassport.blog).
 Design a business process, deploy it, then ask a decision model about the cases moving through it: in the playground,
 over the API, or from your own agent over MCP.
 
+[![Open Golden Passport AI](https://img.shields.io/badge/Open-Golden%20Passport%20AI-8a6424?style=for-the-badge)](https://ai.goldenpassport.com)
+[![Docs](https://img.shields.io/badge/Read-the%20docs-2a62d4?style=for-the-badge)](https://docs.goldenpassport.com)
+
+**[Open Golden Passport AI](https://ai.goldenpassport.com)** · [Docs](https://docs.goldenpassport.com) ·
+[goldenpassport.com](https://goldenpassport.com) · [Ideas and requests](https://github.com/GoldenPassport/gpai-community)
+
 | Repository | What it is |
 | :-- | :-- |
 | **gpai‑process‑motion‑planner‑app** | **The app.** Design processes stage by stage, deploy them in versions, ask about live cases, check texts and data against plain-English checklists, and trace every call. |
