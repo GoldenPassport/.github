@@ -27,9 +27,8 @@ Opening soon as open source, under the Apache 2.0 licence.
 ### Quickstart
 
 Once the repositories are open, run Golden Passport AI on your own computer. You need [Rust](https://rustup.rs),
-SQLCipher, Node 24+ with [pnpm](https://pnpm.io) 10+, and [Mailpit](https://mailpit.axllent.org), which catches the
-sign-in emails locally. `scripts/setup.sh` checks for them, says how to install what is missing, and installs the
-packages.
+a C compiler, SQLCipher, and Node 24+ with [pnpm](https://pnpm.io) 10+. `scripts/setup.sh` checks for them, says how
+to install what is missing, and installs the packages.
 
 ```bash
 git clone https://github.com/GoldenPassport/gpai-process-motion-planner.git
@@ -40,8 +39,9 @@ scripts/setup.sh
 scripts/dev.sh
 ```
 
-Open http://localhost:3200, sign in with any email, and open the link that arrives in Mailpit at
-http://localhost:8025. The decision model, [Kev](https://github.com/jaredpalmer/kev), is optional: clone it next to the
+Open http://localhost:3200 and sign in with any email: on your own computer no emailed link is needed. (With
+[Mailpit](https://mailpit.axllent.org) installed, `scripts/dev.sh` starts it too, to catch the emails the app sends.)
+The decision model, [Kev](https://github.com/jaredpalmer/kev), is optional: clone it next to the
 others as `kev` and `scripts/dev.sh` starts it too (this needs Python 3.12+ with [uv](https://docs.astral.sh/uv/)).
 Without it the tools still answer, but they say they have not read the texts. The app's README has the details, under
 "Running it".
